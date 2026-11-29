@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T05:02:26.161Z",
+  "lastUpdated": "2026-11-29T23:35:24.701Z",
   "totalIssues": 15,
   "repoCount": 3,
   "repos": [
@@ -14,7 +14,7 @@
         "btcpayserver",
         "documentation"
       ],
-      "stars": 431
+      "stars": 432
     },
     {
       "id": 657155945,
@@ -388,8 +388,8 @@
       "body": "The https://docs.btcpayserver.org/WhatsNext/ page needs to be updated to reflect the removal of the distinction between Apps and Plugins.\n\nAs explained in issue #1559, BTCPay Server no longer separates Apps and Plugins. What used to be called apps are now core system plugins. From the user’s perspective, features such as Point of Sale and Crowdfunding are now presented as plugins in the sidebar.\nT\nhe goal of this task is straightforward: remove references to apps and make sure the page consistently refers to Crowdfunding, Point of Sale, and Pay Button as plugins, within the plugins section.\n\nT",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
       "createdAt": "2026-03-18T11:40:02Z",
-      "updatedAt": "2026-04-26T10:47:46Z",
-      "commentsCount": 5,
+      "updatedAt": "2026-11-24T14:09:48Z",
+      "commentsCount": 6,
       "reactionCount": 0,
       "labels": [
         {
@@ -418,8 +418,8 @@
       "body": "Our documentation at https://docs.btcpayserver.org/Walkthrough is slightly outdated.\n\nThe goal of that page is to walk users through each item in the sidebar in the order it appears, give a short explanation of what it does, and link to a dedicated page where they can learn more about that feature.\nHere’s the proposed approach for refactoring this page:\n\n1. Set up a local BTCPay Server instance if you do not already have access to a server with admin permissions. This is important because some sidebar features are only visible to admins. We should also highlight this in the documentation, sinc",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1559",
       "createdAt": "2026-03-18T11:11:36Z",
-      "updatedAt": "2026-11-09T20:48:13Z",
-      "commentsCount": 7,
+      "updatedAt": "2026-11-24T16:02:04Z",
+      "commentsCount": 8,
       "reactionCount": 0,
       "labels": [
         {
@@ -930,8 +930,8 @@
       "body": "The https://docs.btcpayserver.org/WhatsNext/ page needs to be updated to reflect the removal of the distinction between Apps and Plugins.\n\nAs explained in issue #1559, BTCPay Server no longer separates Apps and Plugins. What used to be called apps are now core system plugins. From the user’s perspective, features such as Point of Sale and Crowdfunding are now presented as plugins in the sidebar.\nT\nhe goal of this task is straightforward: remove references to apps and make sure the page consistently refers to Crowdfunding, Point of Sale, and Pay Button as plugins, within the plugins section.\n\nT",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
       "createdAt": "2026-03-18T11:40:02Z",
-      "updatedAt": "2026-04-26T10:47:46Z",
-      "commentsCount": 5,
+      "updatedAt": "2026-11-24T14:09:48Z",
+      "commentsCount": 6,
       "reactionCount": 0,
       "labels": [
         {
@@ -960,8 +960,8 @@
       "body": "Our documentation at https://docs.btcpayserver.org/Walkthrough is slightly outdated.\n\nThe goal of that page is to walk users through each item in the sidebar in the order it appears, give a short explanation of what it does, and link to a dedicated page where they can learn more about that feature.\nHere’s the proposed approach for refactoring this page:\n\n1. Set up a local BTCPay Server instance if you do not already have access to a server with admin permissions. This is important because some sidebar features are only visible to admins. We should also highlight this in the documentation, sinc",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1559",
       "createdAt": "2026-03-18T11:11:36Z",
-      "updatedAt": "2026-11-09T20:48:13Z",
-      "commentsCount": 7,
+      "updatedAt": "2026-11-24T16:02:04Z",
+      "commentsCount": 8,
       "reactionCount": 0,
       "labels": [
         {
