@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:59:36.769Z",
+  "lastUpdated": "2026-12-08T22:54:32.679Z",
   "totalIssues": 15,
   "repoCount": 3,
   "repos": [
@@ -24,7 +24,7 @@
       "url": "https://github.com/btcpayserver/app",
       "language": "HTML",
       "topics": [],
-      "stars": 22
+      "stars": 23
     },
     {
       "id": 1054915099,
@@ -388,8 +388,8 @@
       "body": "The https://docs.btcpayserver.org/WhatsNext/ page needs to be updated to reflect the removal of the distinction between Apps and Plugins.\n\nAs explained in issue #1559, BTCPay Server no longer separates Apps and Plugins. What used to be called apps are now core system plugins. From the user’s perspective, features such as Point of Sale and Crowdfunding are now presented as plugins in the sidebar.\nT\nhe goal of this task is straightforward: remove references to apps and make sure the page consistently refers to Crowdfunding, Point of Sale, and Pay Button as plugins, within the plugins section.\n\nT",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
       "createdAt": "2026-03-18T11:40:02Z",
-      "updatedAt": "2026-11-24T14:09:48Z",
-      "commentsCount": 6,
+      "updatedAt": "2026-12-06T20:48:28Z",
+      "commentsCount": 5,
       "reactionCount": 0,
       "labels": [
         {
@@ -930,8 +930,8 @@
       "body": "The https://docs.btcpayserver.org/WhatsNext/ page needs to be updated to reflect the removal of the distinction between Apps and Plugins.\n\nAs explained in issue #1559, BTCPay Server no longer separates Apps and Plugins. What used to be called apps are now core system plugins. From the user’s perspective, features such as Point of Sale and Crowdfunding are now presented as plugins in the sidebar.\nT\nhe goal of this task is straightforward: remove references to apps and make sure the page consistently refers to Crowdfunding, Point of Sale, and Pay Button as plugins, within the plugins section.\n\nT",
       "url": "https://github.com/btcpayserver/btcpayserver-doc/issues/1563",
       "createdAt": "2026-03-18T11:40:02Z",
-      "updatedAt": "2026-11-24T14:09:48Z",
-      "commentsCount": 6,
+      "updatedAt": "2026-12-06T20:48:28Z",
+      "commentsCount": 5,
       "reactionCount": 0,
       "labels": [
         {
